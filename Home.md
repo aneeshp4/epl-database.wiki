@@ -1,6 +1,6 @@
 ## English Premiere League (2019-2020) Database
 
-For this project, we will be using a dataset from [kaggle](https://www.kaggle.com/datasets/saife245/english-premier-league?resource=download), specifically choosing to focus on the 2019-2020 season.
+For this project, we will be using a dataset from [kaggle](https://www.kaggle.com/datasets/saife245/english-premier-league?resource=download), specifically choosing to focus on the 2019-2020 season (using the 2019-2020.csv file).
 
 ### Example Questions this Database can Answer:
 1. Which teams have the most discrepancy in win rate between home and away games?
