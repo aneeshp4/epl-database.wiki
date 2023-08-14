@@ -13,5 +13,5 @@ To take the raw data and insert it into the database, we follow the exact steps 
 
 ## Recreating our database
 1. First run [EPL_project.sql](https://github.com/aneeshp4/epl-database/blob/main/EPL_Project.sql)
-2. Then import the [dataset](https://github.com/aneeshp4/epl-database/blob/main/2019-20.csv) using the table data wizard. Be sure the name the resulting table "RawData".
+2. Then import the [dataset](https://github.com/aneeshp4/epl-database/blob/main/2019-20.csv) using the table data wizard. Be sure to name the resulting table "RawData".
 3. Run [EPL_Database_Implementation.sql](https://github.com/aneeshp4/epl-database/blob/main/EPL_Database_Implementation.sql)
