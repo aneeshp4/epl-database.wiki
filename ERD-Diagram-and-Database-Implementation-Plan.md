@@ -5,7 +5,7 @@ We plan to structure the database after the following [Entity Relationship Diagr
 ![Screenshot 2023-08-13 at 11 00 10 PM](https://github.com/aneeshp4/epl-database/assets/69907361/b9bd9b1b-8f43-49b4-bc3f-d9cafdb7cb86)
 
 
-## Build Plan
+## Implementation Plan
 1. First we will import the csv file into MySQL Workbench as a single table.
 2. Then we will create each of the tables as defined by the ERD diagram above in the following order: Team, Matches, FullTimeResults, HalfTimeResults, Odds, AsianHandicapBetting, OverUnderBetting. We will create these tables in this order to ensure that proper foreign key constraints are established. We've included the [EPL_Project.sql](https://github.com/aneeshp4/epl-database/blob/main/EPL_Project.sql) file in this repository to see the creation of these tables and their constraints.
 3. Next we will fill the Teams table by taking the UNION of the HomeTeam and AwayTeam columns as a subquery, and using the resulting column to populate the Teams table. The TeamID's should be automatically created by AUTO_INCREMENT.
