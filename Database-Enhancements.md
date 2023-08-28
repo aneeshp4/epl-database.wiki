@@ -65,7 +65,7 @@ We had a little bit of frontend experience, and more specifically React experien
 We spent about 6 to 7 hours on Sunday, August 27 building all of the React components and styling the project with CSS.
 
 
-## Sources For Database Enhancements:
+## References For Database Enhancements:
 - Backend:
 > - https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
 > - https://lo-victoria.com/build-a-rest-api-with-nodejs-routes-and-controllers
