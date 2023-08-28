@@ -1,5 +1,3 @@
-# Database Implementation
-
 ## Database Structure/Schema:
 The SQL queries required to build the following schema can be found [here](https://github.com/aneeshp4/epl-database/blob/main/EPL_Project.sql).
 
