@@ -4,7 +4,7 @@ For this project, we will be using a dataset from [kaggle](https://www.kaggle.co
 
 ### Table of Contents:
 - [The Dataset](https://github.com/aneeshp4/epl-database/wiki/Database-Key)
+- [Purpose of the Project](https://github.com/aneeshp4/epl-database/wiki/Project-Purpose)
 - [Database Implementation](https://github.com/aneeshp4/epl-database/wiki/Database-Implementation)
 > - [Database Implementation Plan](https://github.com/aneeshp4/epl-database/wiki/ERD-Diagram-and-Database-Implementation-Plan)
-- [Questions The Database Can Answer](https://github.com/aneeshp4/epl-database/wiki/Answering-Statistical-Questions-with-the-Database)
 - [Web Project Using Database](https://github.com/aneeshp4/epl-database/wiki/Database-Enhancements)
