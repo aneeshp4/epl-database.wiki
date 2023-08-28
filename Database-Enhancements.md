@@ -4,6 +4,24 @@ The goal of our enhancement was to build a frontend for the user to interact wit
 2. Rest API/Backend: The purpose of the backend was so abstract away any SQL from the frontend, so that no end user (person using the frontend) could see how we interact with the database, but are still able to get data from the database.
 3. Frontend: Have the user actually be able to interact with the data in our database.
 
+The main features we wanted in our end product were to give users the ability to filter matches played by a team, a specific month, or both, and to be able to look at detailed match statistics and odds of a chosen match.
+
+## End Product
+
+### Filtering Matches:
+
+![Filtering](https://github.com/aneeshp4/epl-database/assets/69907361/eef4cb9d-0bec-41df-afb5-2ba5071c9201)
+
+### Lazy Loading of Matches:
+
+![LazyLoading](https://github.com/aneeshp4/epl-database/assets/69907361/204a2c9a-2db6-4a2a-b65c-65b1f66841c6)
+
+### Viewing Detailed Match Statistics and Odds:
+
+![MatchDetails](https://github.com/aneeshp4/epl-database/assets/69907361/ced1419d-f284-49ce-886b-87b606572e70)
+
+## How We Built It
+
 ### AWS
 Using the AWS Learner Lab for AWS, we first set up an EC2 instance:
 - The EC2 instance we used was a t2.micro running a RedHat Linux OS.
@@ -45,3 +63,16 @@ We had a little bit of frontend experience, and more specifically React experien
 
 #### Timeline for this portion of the project:
 We spent about 6 to 7 hours on Sunday, August 27 building all of the React components and styling the project with CSS.
+
+
+## Sources For Database Enhancements:
+- Backend:
+> - https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
+> - https://lo-victoria.com/build-a-rest-api-with-nodejs-routes-and-controllers
+> - https://expressjs.com/en/guide/database-integration.html#mysql
+
+- AWS:
+> - https://aws.amazon.com/getting-started/hands-on/create-mysql-db/
+
+- Frontend:
+> - https://www.geeksforgeeks.org/how-to-create-a-table-in-reactjs/
