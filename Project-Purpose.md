@@ -1,5 +1,3 @@
-## Example Questions this Database can Answer
-
 Given that the purpose of this database is to provide statistical insights into the COVID affected 2019-2020 English Premier League season, here are some questions this database can answer:
 1. Which teams have the most discrepancy in win rate between home and away games?
 2. How much more likely is it that a team winning at half-time wins the game?
